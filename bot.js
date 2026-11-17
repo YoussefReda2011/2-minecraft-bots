@@ -1,8 +1,8 @@
 const mineflayer = require('mineflayer');
 
 const botsConfig = [
-  { username: 'MO_Khaled', command: '/login bot1123$$$', delay: 0 },
-  { username: 'ItzRealAli', command: '/login bot2123$$$', delay: 5000 }
+  //{ username: 'MO_Khaled', command: '/login bot1123$$$', delay: 0 },
+  { username: 'ItzRealAli', command: '/login bot2123$$$', delay: 0 }
 ];
 
 function createBot(config) {
